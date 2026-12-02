@@ -1,0 +1,6 @@
+# Dataset locations that are NOT under images/ in the repo. Read-only; never written to, never copied into the repo.
+Pitts30k:
+  root: ~/data/pitts30k/images/test   # (or set the environment variable PITTS30K_ROOT) Pitts30k TEST split (pre-split layout, UTM in the file names)
+  database: database        # 10,000 images
+  queries: queries          # 6,816 images
+  pos_dist_m: 25.0          # standard Pitts30k criterion: database image within 25 m (UTM) of the query

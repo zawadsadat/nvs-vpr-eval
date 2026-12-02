@@ -1,0 +1,9 @@
+# ViewCrafter (second generator, Task 3 2026-11-08): query side, seed 1, n = 50, GardensPoint / Corridor / SFU, zero / mid / high.
+datasets: [GardensPoint, Corridor, SFU]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+generators: [viewcrafter]
+subsets: [synth_only, mixed]
+sides: [query]
+magnitudes: [zero, mid, high]
+synth_seeds: [1]
+ns: [50]

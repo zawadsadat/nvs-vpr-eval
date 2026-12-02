@@ -1,0 +1,6 @@
+# Pitts30k baseline (Stage A, 2026-11-19): all 6,816 real queries vs the full 10,000-image database, 8 global descriptors.
+# PatchNetVLAD is not evaluated exhaustively on Pitts30k (NetVLAD top-100 + local re-ranking on selected sources only,
+# scripts/21_pitts_pnv.py). Query side only; no reference-side specs for this dataset.
+datasets: [Pitts30k]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+subsets: [real_only]

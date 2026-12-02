@@ -1,0 +1,10 @@
+# Zero-pose control (identical camera): GenWarp re-rendering, plus warp_only / homography as identity-warp
+# pipeline controls; seeds 1-3, n=100, both sides. (Supersedes zero_nongen.yaml, 2026-11-08.)
+datasets: [GardensPoint, StLucia, SFU, Corridor, ESSEX3IN1]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+generators: [genwarp, warp_only, homography]
+subsets: [synth_only, mixed]     # query: synth_only (+ paired) and mixed; ref: mixed (real queries vs real_db + synthetic refs)
+sides: [query, ref]
+magnitudes: [zero]
+synth_seeds: [1, 2, 3]
+ns: [100]

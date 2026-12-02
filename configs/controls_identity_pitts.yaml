@@ -1,0 +1,9 @@
+# 2026-11-23 identity-pose controls (query side, synth_only, paired with the sources); n = [1000] only
+datasets: [Pitts30k]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+subsets: [synth_only]
+generators: [resize_only, vae_roundtrip]
+sides: [query]
+magnitudes: [zero]
+synth_seeds: [1, 2, 3]
+ns: [1000]

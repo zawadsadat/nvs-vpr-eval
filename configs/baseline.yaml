@@ -1,0 +1,4 @@
+# Baseline: real queries vs real database, no synthetic images. 5 datasets x 7 descriptors.
+datasets: [GardensPoint, StLucia, SFU, Corridor, ESSEX3IN1]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+subsets: [real_only]

@@ -1,0 +1,9 @@
+# Pitts30k, GenWarp vs ViewCrafter on the same first 50 seed-1 sources (query side, zero / mid / high)
+datasets: [Pitts30k]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+subsets: [synth_only]
+generators: [genwarp, viewcrafter]
+sides: [query]
+magnitudes: [zero, mid, high]
+synth_seeds: [1]
+ns: [50]

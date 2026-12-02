@@ -1,0 +1,10 @@
+# Pitts30k Stage B: query side only, synth_only (1,000 synthetic queries per seed vs the full real database) with the
+# paired comparison to the 1,000 sources; real_only re-evaluated for the baseline assertion. No mixed sets, no ref side.
+datasets: [Pitts30k]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+subsets: [real_only, synth_only]
+generators: [genwarp, warp_only, homography]
+sides: [query]
+magnitudes: [zero, low, mid, high]
+synth_seeds: [1, 2, 3]
+ns: [1000]

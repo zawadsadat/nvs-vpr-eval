@@ -1,0 +1,9 @@
+# Non-generative baselines on the same sources and poses as main.yaml: warp_only and homography.
+datasets: [GardensPoint, StLucia, SFU, Corridor, ESSEX3IN1]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+generators: [warp_only, homography]
+subsets: [synth_only, mixed]
+sides: [query, ref]
+magnitudes: [low, mid, high]
+synth_seeds: [1, 2, 3]
+ns: [10, 50, 100]

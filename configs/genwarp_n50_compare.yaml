@@ -1,0 +1,10 @@
+# GenWarp on the same 50 sources as the ViewCrafter subset (first 50 of the seed-1 selection): zero at n = 50 is not in
+# zero.yaml (ns [100]); mid / high at n = 50 already come from main.yaml (--skip-done skips them).
+datasets: [GardensPoint, Corridor, SFU]
+descriptors: [HDC-DELF, AlexNet, NetVLAD, PatchNetVLAD, CosPlace, EigenPlaces, SAD, MixVPR, SALAD]
+generators: [genwarp]
+subsets: [synth_only, mixed]
+sides: [query]
+magnitudes: [zero, mid, high]
+synth_seeds: [1]
+ns: [50]
